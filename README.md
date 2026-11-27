@@ -1,7 +1,6 @@
 # trace-to-sequence
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-trace-to-sequence)](https://pypi.org/project/trysac-trace-to-sequence/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-trace-to-sequence)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u040-trace-to-sequence/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u040-trace-to-sequence/actions/workflows/ci.yml)
 
 Convert OTLP JSON or simple span JSON traces into Mermaid sequence diagrams of calls and returns between services, with safe label escaping
@@ -14,10 +13,12 @@ sequence diagram that can be pasted into Markdown.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-trace-to-sequence
+pip install "git+https://github.com/Trysac/u040-trace-to-sequence"
 # or
-uv add trysac-trace-to-sequence
+uv add "git+https://github.com/Trysac/u040-trace-to-sequence"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
